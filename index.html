@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anastasiia Tatarova — Portfolio</title>
+  <meta name="description" content="Anastasiia Tatarova — Full-Stack Developer. React, Next.js, Node.js, MongoDB. Portfolio." />
+  <style>
+    :root{
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb; /* calm blue */
+      --card: #f8fafc;
+      --radius: 12px;
+      --maxw: 980px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:48px 20px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+    }
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      margin-bottom:28px;
+    }
+    .avatar{
+      width:86px;height:86px;border-radius:14px;background:linear-gradient(135deg,#eef2ff 0%, #f8fafc 100%);
+      display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--accent);
+      box-shadow:0 6px 14px rgba(37,99,235,0.06);
+      font-size:20px;
+    }
+    .title h1{margin:0;font-size:20px}
+    .title p{margin:4px 0 0 0;color:var(--muted);font-size:14px}
+
+    main{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:start}
+
+    .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .about h2{margin:0 0 10px 0;font-size:16px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:#fff;padding:8px 10px;border-radius:999px;border:1px solid rgba(15,23,42,0.04);font-size:13px;color:var(--muted)}
+
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{display:flex;gap:12px;align-items:flex-start}
+    .project .p-left{flex:1}
+    .project h3{margin:0;font-size:15px}
+    .project p{margin:6px 0 0 0;color:var(--muted);font-size:13px}
+    .links{margin-top:8px}
+    .links a{color:var(--accent);text-decoration:none;font-size:13px;margin-right:10px}
+
+    aside .card + .card{margin-top:18px}
+    .contact p{margin:6px 0;color:var(--muted);font-size:14px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:13px}
+
+    footer{margin-top:28px;color:var(--muted);font-size:13px}
+
+    @media (max-width:880px){
+      main{grid-template-columns:1fr;}
+      .avatar{width:72px;height:72px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">AT</div>
+      <div class="title">
+        <h1>Anastasiia Tatarova</h1>
+        <p>Full-Stack Developer · Odesa, Ukraine · Remote</p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about">
+          <h2>Profile</h2>
+          <p>Full-Stack Developer building responsive, user-friendly web apps with React, Next.js and Node.js. I focus on clean UI, reliable functionality and clear code structure. Experienced with backend (Node + MongoDB) and basic AI integrations (Python).</p>
+
+          <h2 style="margin-top:16px">Tech skills</h2>
+          <div class="skills" style="margin-top:8px">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript (ES6+)</span>
+            <span class="chip">React</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">REST API</span>
+            <span class="chip">Git</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Projects</h2>
+          <div class="projects">
+
+            <div class="project">
+              <div class="p-left">
+                <h3>Friendly AI</h3>
+                <p>Chatbot app with Node.js backend, MongoDB and Python logic for intent recognition and response generation.</p>
+                <div class="links"><a href="https://friendly-ai-three.vercel.app" target="_blank">Live</a><a href="https://github.com/S-Chili/friendly-AI-frontend" target="_blank">Code</a></div>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="p-left">
+                <h3>Marevo</h3>
+                <p>Adaptive website with interactive design and smooth animations.</p>
+                <div class="links"><a href="https://s-chili.github.io/marevo/" target="_blank">Live</a><a href="https://github.com/S-Chili/marevo" target="_blank">Code</a></div>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="p-left">
+                <h3>Pairs Game</h3>
+                <p>Memory game with randomized cards and score tracking.</p>
+                <div class="links"><a href="https://s-chili.github.io/Pairs/" target="_blank">Live</a><a href="https://github.com/S-Chili/Pairs" target="_blank">Code</a></div>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="p-left">
+                <h3>Snake JS</h3>
+                <p>Classic Snake game implemented in JavaScript with real-time score tracking.</p>
+                <div class="links"><a href="https://s-chili.github.io/Snake_JS/" target="_blank">Live</a><a href="https://github.com/S-Chili/Snake_JS" target="_blank">Code</a></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>About the work</h2>
+          <p>I prefer remote, calm teams with clear communication and steady processes. I value stability, learning and building projects that work reliably. Open to small paid tasks and project-based collaboration.</p>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card contact">
+          <h2>Contact</h2>
+          <p>📞 093-075-43-64</p>
+          <p>✉️ <a href="mailto:nastya.tatarova1@gmail.com">nastya.tatarova1@gmail.com</a></p>
+          <p>💻 <a href="https://github.com/S-Chili" target="_blank">github.com/S-Chili</a></p>
+          <p style="margin-top:12px"><a class="btn" href="mailto:nastya.tatarova1@gmail.com">Email me</a></p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h2>Education</h2>
+          <p>GoIT — Full Stack Developer (2022–2023)</p>
+          <p>Mykolayiv National Agrarian University — Master's, Electrical Engineering (2011–2017)</p>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      <p>© Anastasiia Tatarova — Full-Stack Developer · Odesa, Ukraine · Remote</p>
+    </footer>
+  </div>
+</body>
+</html>
